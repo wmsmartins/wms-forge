@@ -228,6 +228,7 @@ h3 { font-size: 1.25rem; line-height: 1.25; font-weight: 700; }
 .lista-marcas { display: flex; flex-wrap: wrap; gap: var(--e2); }
 .lista-marcas li { border: 1px solid var(--borda-ui); border-radius: 999px; padding: 0.2rem 0.75rem; font-size: 0.9375rem; }
 .rotulo-lista { color: var(--texto-2); font-size: 0.875rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
+.rotulo-tambem { margin: var(--e6) 0 var(--e3); }
 .lista-simples li { position: relative; padding-left: 1.4rem; }
 .lista-simples li + li { margin-top: var(--e1); }
 .lista-simples li::before { content: "→"; position: absolute; left: 0; color: var(--destaque); }

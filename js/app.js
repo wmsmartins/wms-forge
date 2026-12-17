@@ -9,6 +9,7 @@
   var TIPOS = {
     dashboard: { rot: 'Dashboard ou painel', ass: 'dashboard', p2: 'Origem dos dados' },
     site: { rot: 'Site ou página', ass: 'site', p2: 'O que o site precisa fazer' },
+    rede: { rot: 'Monitoramento de rede', ass: 'monitoramento de rede', p2: 'Tamanho da rede' },
     indefinido: { rot: 'Ainda não sei', ass: 'preciso de ajuda para escolher', p2: 'Já tem algo pronto' }
   };
 
